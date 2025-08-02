@@ -1,0 +1,144 @@
+body {
+    overflow: hidden;
+    user-select: none;
+    background-color: #000;
+
+    font-family: 'SF Pro Display', sans-serif;
+    color: #ffffff; 
+    
+    display: flex;
+    justify-content: center;
+}
+
+.up-light-gray-buttons {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20rem;
+    font-weight: 400;
+}
+.up-light-gray-buttons div {
+    font-size: 26px;
+    display: flex;
+    align-items: center; 
+    justify-content: center; 
+    margin: 4.75px;
+    background-color: #6a696e;
+    width: 80px;
+    height: 80px;
+    border-radius: 50px;
+}
+.up-light-gray-buttons img {
+    width: 100px;
+    height: 90px;
+    margin-left: 7.5px;
+    margin-bottom: 10px;
+}
+
+.lateral-orange-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    margin-left: 22.75rem;
+    margin-top: -5.6rem;
+    font-weight: 400;
+}
+.lateral-orange-buttons div {
+    display: flex;
+    align-items: center; 
+    justify-content: center; 
+    background-color: #ff9201;
+    width: 80px;
+    height: 80px;
+    border-radius: 50px;
+    margin: 4.75px;
+}
+
+.last-numbers-buttons {
+    display: flex;
+    flex-direction: row;
+    font-weight: 400;
+    position: relative;
+    margin-left: 5.75rem;
+    margin-top: -22.20rem;
+}
+.last-numbers-buttons div {
+    font-size: 26px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 4.75px;
+    background-color: #48484a;
+    width: 80px;
+    height: 80px;
+    border-radius: 50px;
+}
+
+.second-numbers-buttons {
+    display: flex;
+    flex-direction: row;
+    font-weight: 400;
+    position: relative;
+    margin-left: 5.75rem;
+}
+.second-numbers-buttons div {
+    font-size: 26px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 4.75px;
+    background-color: #48484a;
+    width: 80px;
+    height: 80px;
+    border-radius: 50px;
+}
+
+.first-numbers-buttons {
+    display: flex;
+    flex-direction: row;
+    font-weight: 400;
+    position: relative;
+    margin-left: 5.75rem;
+}
+.first-numbers-buttons div {
+    font-size: 26px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 4.75px;
+    background-color: #48484a;
+    width: 80px;
+    height: 80px;
+    border-radius: 50px;
+}
+
+.down-buttons {
+    display: flex;
+    flex-direction: row;
+    font-weight: 400;
+    position: relative;
+    margin-left: 5.75rem;
+}
+.down-buttons div {
+    font-size: 26px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 4.75px;
+    background-color: #48484a;
+    width: 80px;
+    height: 80px;
+    border-radius: 50px;
+}
+
+#result {
+    font-size: 64px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    margin-left: 25rem;
+    top: 19.5rem;
+}
